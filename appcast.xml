@@ -1,0 +1,22 @@
+<?xml version="1.0" standalone="yes"?>
+<rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0">
+    <channel>
+        <title>Pitband</title>
+        <item>
+            <title>0.1.0</title>
+            <pubDate>Fri, 27 Nov 2026 16:12:35 +0200</pubDate>
+            <link>https://github.com/tvidenov/pitband-releases/releases</link>
+            <sparkle:version>24</sparkle:version>
+            <sparkle:shortVersionString>0.1.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description><![CDATA[<p>The first public build of Pitband for Mac.</p>
+<p>Drop in a song and Pitband separates the band on your Mac, then writes out each part and helps you practise it.</p>
+<ul><li><b>Every part, written out:</b> chords with lyrics, guitar (chord shapes, strumming, tab), piano, bass, drums and vocals.</li><li><b>Three ways to add a song:</b> an audio file, a song from your Music library (ordinary files only, not Apple Music downloads), or a YouTube or SoundCloud link.</li><li><b>Practice tools:</b> a six-stem mixer to mute or solo an instrument, slowing down without changing pitch, loops, key changes and a tuner.</li><li><b>Learn:</b> play through a microphone, an audio interface or a MIDI instrument and get feedback on notes and timing.</li><li><b>Footlights:</b> a play-along game, with lanes on the keyboard or your real strings, frets and keys.</li><li><b>Export:</b> MusicXML parts and a MIDI file.</li></ul>
+<p>Good to know:</p>
+<ul><li>The first launch sets up the music engine. It takes about six minutes and downloads about 0.5 GB; the first song downloads about 2 GB of models.</li><li>Transcription is automatic and is a first draft: expect some wrong chords and notes, which you can correct.</li><li>Everything runs on your Mac. Nothing is uploaded and there is no account.</li></ul>
+<p>Requires a Mac with Apple silicon and macOS 14 or later.</p>]]></description>
+            <enclosure url="https://github.com/tvidenov/pitband-releases/releases/download/v0.1.0/Pitband-0.1.0.dmg" length="19254318" type="application/octet-stream" sparkle:edSignature="IyJowgB2CRbtSbgTJy3qbd+MAWaxZuUh9J/3raHzEuqJBq3uUP9GLG5lrwpIv5mgxPtyEC5VnacS7cUjwHYPCg=="/>
+        </item>
+    </channel>
+</rss>
