@@ -3,6 +3,42 @@
     <channel>
         <title>Pitband</title>
         <item>
+            <title>0.1.1</title>
+            <pubDate>Sat, 28 Nov 2026 09:39:39 +0200</pubDate>
+            <link>https://github.com/tvidenov/pitband-releases/releases</link>
+            <sparkle:version>51</sparkle:version>
+            <sparkle:shortVersionString>0.1.1</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description><![CDATA[<p>This update makes the charts line up with the music, and adds audio export.</p>
+<p>Accuracy:</p>
+<ul>
+<li><strong>Chords arrive on time:</strong> chord changes used to appear later and later as a song went on, up to a second or two by the end. They now stay with the audio.</li>
+<li><strong>Calmer, truer bass:</strong> a held bass note is written as one note instead of a run of repeats.</li>
+<li><strong>Vocals closer to pitch:</strong> sung notes land on the right pitch far more often.</li>
+<li><strong>Songs in 6/8:</strong> songs with a swaying six-beat feel that were given uneven bars now get steady 6/8 bars. This applies to songs you add from now on.</li>
+</ul>
+<p>Your existing songs are updated for you:</p>
+<ul>
+<li>The first launch quietly corrects chords, bass and vocal pitch in the songs you already have, a few seconds per song. You can keep using the app meanwhile.</li>
+<li>Bar lines and sections stay as they were. To get the new 6/8 bars for a song you already added, add it again.</li>
+<li>Where a part changed a lot, your earlier scores and progress for that part are set aside, since they were measured against the old chart.</li>
+</ul>
+<p>New:</p>
+<ul>
+<li><strong>Export audio:</strong> save any single instrument, all six stems, or your own mix as WAV or M4A.</li>
+</ul>
+<p>Fixes:</p>
+<ul>
+<li>Play and Learn hear your instrument more reliably, and one strum no longer scores two chords.</li>
+<li>A damaged song no longer hides the rest of the library.</li>
+<li>Safer updates and start-up, and tighter protection around the built-in engine.</li>
+</ul>
+<p>Requires a Mac with Apple silicon and macOS 14 or later.</p>
+]]></description>
+            <enclosure url="https://github.com/tvidenov/pitband-releases/releases/download/v0.1.1/Pitband-0.1.1.dmg" length="19449243" type="application/octet-stream" sparkle:edSignature="TIlMotHxELTRMhAiW1Giw8pYirn7AoZhG9dq6HD77AUE8GbbHw5pewb3nu+VbxCLVwvDansrNwDdKAJG1syQDA=="/>
+        </item>
+        <item>
             <title>0.1.0</title>
             <pubDate>Fri, 27 Nov 2026 16:12:35 +0200</pubDate>
             <link>https://github.com/tvidenov/pitband-releases/releases</link>
