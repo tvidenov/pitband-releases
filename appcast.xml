@@ -3,6 +3,34 @@
     <channel>
         <title>Pitband</title>
         <item>
+            <title>0.1.2</title>
+            <pubDate>Sat, 28 Nov 2026 10:47:49 +0200</pubDate>
+            <link>https://github.com/tvidenov/pitband-releases/releases</link>
+            <sparkle:version>59</sparkle:version>
+            <sparkle:shortVersionString>0.1.2</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description><![CDATA[<p>More accurate charts for the songs you add from now on, and clearer tab.</p>
+<p>Accuracy, for newly added songs:</p>
+<ul>
+<li><strong>Right time signature:</strong> songs in 6/8 that were labelled 6/4 or 2/4 now read 6/8, with the tempo counted the way you would tap it.</li>
+<li><strong>Songs that are not at concert pitch:</strong> recordings tuned a little sharp or flat are now read at their own tuning, so chords and notes no longer come out a semitone off.</li>
+<li><strong>Bass:</strong> notes the first pass missed are filled in from the bass track itself, a note that is struck again is written as struck again, and stray wrong-octave notes are removed.</li>
+<li><strong>Quiet intros:</strong> a faint passage no longer produces an out-of-key chord or a flurry of chord changes.</li>
+<li><strong>To the last bar:</strong> notes and chords now run to the end of the song.</li>
+</ul>
+<p>To get these for a song you already have, add it again.</p>
+<p>Easier to read:</p>
+<ul>
+<li><strong>Held notes in tab:</strong> a long note now draws a line to where it ends, instead of a number followed by empty bars.</li>
+<li><strong>Chord names</strong> that fall close together no longer overlap.</li>
+<li><strong>Set-aside scores:</strong> where the last update corrected a part and set your earlier scores aside, Play and Learn now say so.</li>
+</ul>
+<p>Requires a Mac with Apple silicon and macOS 14 or later.</p>
+]]></description>
+            <enclosure url="https://github.com/tvidenov/pitband-releases/releases/download/v0.1.2/Pitband-0.1.2.dmg" length="19460080" type="application/octet-stream" sparkle:edSignature="Soe6dQenu1C4uQTxC6OBoo+yt9atH6WBGWlZsSZM5wqmMK2pyFZevgVRPkmqkzaQ1vgaX8cTonUiLjY+rVJfDA=="/>
+        </item>
+        <item>
             <title>0.1.1</title>
             <pubDate>Sat, 28 Nov 2026 09:39:39 +0200</pubDate>
             <link>https://github.com/tvidenov/pitband-releases/releases</link>
